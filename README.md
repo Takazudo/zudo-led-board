@@ -9,7 +9,9 @@ This repository contains KiCad project settings and schematic source files for t
 
 The LED schematic generator files in `scripts/schgen/` are `gen_schematic.py`, `schgen_core.py` and `sexp.py`. Static comparison with the historical revision below confirmed that all three files are byte-for-byte unchanged. The project settings differ only in project and sheet filenames and display names. Each specification changes only its output path (`OUT`) and retains its original `PROJECT_NAME` seed (`board-l` or `swd-adapter`).
 
-**Rebuild limits.** The generator requires `symbols/zudo-led-lamp.kicad_sym`, which is missing from this checkout. No native rebuild was performed, and generated sheet UUIDs remain unverified. The repository contains no generated schematics, PCB layouts or firmware. The historical firmware target was build-only. These file checks do not validate hardware or establish readiness for fabrication, assembly or production.
+The Board L and SWD adapter directories each contain a `sym-lib-table` and an `fp-lib-table`. All four tables use the `zudo-led-lamp` alias and paths relative to the KiCad project directory. The symbol tables point to `../../symbols/zudo-led-lamp.kicad_sym` and the footprint tables to `../../footprints/kicad/zudo-led-lamp.pretty`.
+
+**Rebuild limits.** Both libraries are missing from this checkout. The schematic generator requires the symbol library. No native rebuild was performed, and generated sheet UUIDs remain unverified. The repository contains no generated schematics, PCB layouts or firmware. The historical firmware target was build-only. These file checks do not validate hardware or establish readiness for fabrication, assembly or production.
 
 [Historical source revision](https://github.com/Takazudo/zudo-pd/tree/f700caa21759c2ef99a6296e100664f996eb4b43) · [Repository](https://github.com/Takazudo/zudo-led-board)
 
