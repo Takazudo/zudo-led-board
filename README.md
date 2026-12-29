@@ -1,8 +1,10 @@
 # LED Board
 
-LED board and SWD adapter. The firmware target is build-only.
+The historical Board L firmware target was build-only.
 
-This review tree contains documentation only. It includes no design files, firmware, models or production package. It establishes no hardware acceptance or release.
+This repository includes documentation and one historical SWD adapter specification approved for redistribution, `scripts/schgen/swd_adapter_spec.py`. Only the schematic output path (`OUT`) differs from the historical revision linked below. The sheet UUID seed (`PROJECT_NAME`) remains `swd-adapter`. The generated sheet UUID has not been verified here.
+
+The controller design, firmware, complete symbol set and schematic generator are absent, so this checkout cannot reproduce the native KiCad build. Inclusion of the specification does not establish design adoption, PCB or hardware validation, or approval for fabrication or production.
 
 [Historical source revision](https://github.com/Takazudo/zudo-pd/tree/f700caa21759c2ef99a6296e100664f996eb4b43) · [Repository](https://github.com/Takazudo/zudo-led-board)
 

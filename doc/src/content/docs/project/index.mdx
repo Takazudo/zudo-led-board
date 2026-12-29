@@ -1,13 +1,15 @@
 ---
 title: LED Board
-description: Documentation review only.
+description: Historical Board L interfaces and SWD adapter specification.
 ---
 
-LED board and SWD adapter. The firmware target is build-only.
+The historical Board L firmware target was build-only.
 
 ## Scope
 
-This review tree contains documentation only. It includes no design files, firmware, models or production package. It establishes no hardware acceptance or release.
+This repository includes documentation and one historical SWD adapter specification approved for redistribution, `scripts/schgen/swd_adapter_spec.py`. Only the schematic output path (`OUT`) differs from the historical revision linked below. The sheet UUID seed (`PROJECT_NAME`) remains `swd-adapter`. The generated sheet UUID has not been verified here.
+
+The controller design, firmware, complete symbol set and schematic generator are absent, so this checkout cannot reproduce the native KiCad build. Inclusion of the specification does not establish design adoption, PCB or hardware validation, or approval for fabrication or production.
 
 [Historical source revision](https://github.com/Takazudo/zudo-pd/tree/f700caa21759c2ef99a6296e100664f996eb4b43)
 
@@ -24,4 +26,4 @@ The [SWD adapter specification](https://github.com/Takazudo/zudo-pd/blob/f700caa
 
 ## Historical firmware status
 
-The [Board L firmware notes](https://github.com/Takazudo/zudo-pd/blob/f700caa21759c2ef99a6296e100664f996eb4b43/products/led-lamp/firmware/board-l/README.md) list 64 V72 source files and describe a build-only target. The notes report that the image had never been flashed or run on hardware. This checkout includes neither the firmware nor the adapter design.
+The [Board L firmware notes](https://github.com/Takazudo/zudo-pd/blob/f700caa21759c2ef99a6296e100664f996eb4b43/products/led-lamp/firmware/board-l/README.md) list 64 V72 source files and describe a build-only target. The notes report that the image had never been flashed or run on hardware.
