@@ -1,10 +1,15 @@
 # LED Board
 
-The historical Board L firmware target was build-only.
+This repository contains KiCad project settings and schematic source files for the Board L lamp controller and its SWD adapter.
 
-This repository includes documentation and one historical SWD adapter specification approved for redistribution, `scripts/schgen/swd_adapter_spec.py`. Only the schematic output path (`OUT`) differs from the historical revision linked below. The sheet UUID seed (`PROJECT_NAME`) remains `swd-adapter`. The generated sheet UUID has not been verified here.
+| Project | KiCad settings | Specification in `scripts/schgen/` |
+| --- | --- | --- |
+| Board L | `boards/zudo-led-board/zudo-led-board.kicad_pro` | `board_l_spec.py` |
+| SWD adapter | `boards/zudo-led-board-swd-adapter/zudo-led-board-swd-adapter.kicad_pro` | `swd_adapter_spec.py` |
 
-The controller design, firmware, complete symbol set and schematic generator are absent, so this checkout cannot reproduce the native KiCad build. Inclusion of the specification does not establish design adoption, PCB or hardware validation, or approval for fabrication or production.
+The LED schematic generator files in `scripts/schgen/` are `gen_schematic.py`, `schgen_core.py` and `sexp.py`. Static comparison with the historical revision below confirmed that all three files are byte-for-byte unchanged. The project settings differ only in project and sheet filenames and display names. Each specification changes only its output path (`OUT`) and retains its original `PROJECT_NAME` seed (`board-l` or `swd-adapter`).
+
+**Rebuild limits.** The generator requires `symbols/zudo-led-lamp.kicad_sym`, which is missing from this checkout. No native rebuild was performed, and generated sheet UUIDs remain unverified. The repository contains no generated schematics, PCB layouts or firmware. The historical firmware target was build-only. These file checks do not validate hardware or establish readiness for fabrication, assembly or production.
 
 [Historical source revision](https://github.com/Takazudo/zudo-pd/tree/f700caa21759c2ef99a6296e100664f996eb4b43) · [Repository](https://github.com/Takazudo/zudo-led-board)
 
